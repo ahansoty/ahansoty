@@ -2,4 +2,4 @@
 
 bme + cs @ university of michigan
 
-interested in medical technology and ml
+interested in robots, wearables, and signals
